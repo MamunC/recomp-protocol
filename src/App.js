@@ -40,7 +40,7 @@ const DAYS = [
   {
     id: "tuesday",
     label: "TUE",
-    title: "Upper A + Core",
+    title: "Push + Core",
     type: "training",
     color: "#34d399",
     icon: "💪",
@@ -66,14 +66,24 @@ const DAYS = [
     ],
     exercises: [
       {
-        name: "Standing Chest Press",
+        name: "Incline Band Press",
         sets: 3,
+        reps: "8-10",
+        anchor: "Standing, step on band, press up and forward at about 30°",
+        muscles: "Upper Chest · Front Delt · Triceps",
+        desc: "Stand with both feet on the band and a handle in each hand at chest height, palms facing each other if the handles allow. Press forward and up at roughly 30°, the angle of a 30° incline bench, until your arms are nearly straight. Return over 3 seconds. Use the heaviest band you can control for 8-10 reps.",
+        tip: "A neutral (palms-facing) hand position is easier on the elbow. Keep wrists stacked over elbows and elbows about 45° from your torso. Ribs down and glutes squeezed so your lower back does not arch into anterior tilt. If 8-10 reps feel easy, double the band or pause 1 second at the top.",
+        search: "incline band chest press"
+      },
+      {
+        name: "Low-to-High Band Fly",
+        sets: 2,
         reps: "12-15",
-        anchor: "Step on band, press forward",
-        muscles: "Chest · Triceps · Front Delts",
-        desc: "Stand with feet shoulder-width apart, both feet on the band. Hold a handle in each hand at chest height with elbows bent at roughly 90 degrees. Press both hands forward until arms are nearly straight, then slowly return. The band creates continuous tension throughout the movement and gets harder as you extend.",
-        tip: "Keep elbows slightly below shoulder height — going too high shifts stress to the shoulder joint. Wrists must stay neutral at all times. Exhale as you press, inhale as you return. Slow the return to 3 seconds for maximum muscle stimulus.",
-        search: "resistance band chest press standing"
+        anchor: "Standing, both feet on band, sweep handles up and together",
+        muscles: "Upper Chest · Front Delt",
+        desc: "Stand on the band with a handle in each hand beside your hips, a slight bend in the elbows and a slight forward lean. Sweep your hands up and together to about chin height, squeeze for a second, then lower slowly. Alternate sets with the incline press.",
+        tip: "Keep the elbow angle fixed so it stays a chest movement. Hold the handles loosely to spare your forearm extensors. If the band is too light, step wider or shorten the band under your feet.",
+        search: "low to high band chest fly"
       },
       {
         name: "Overhead Press",
@@ -86,24 +96,14 @@ const DAYS = [
         search: "resistance band overhead shoulder press"
       },
       {
-        name: "Seated Row",
-        sets: 3,
-        reps: "12-15",
-        anchor: "Sit on floor, band around both feet",
-        muscles: "Lats · Rhomboids · Biceps · Rear Delts",
-        desc: "Sit on the floor with legs extended, band looped around both feet. Start with arms extended and a slight forward lean, then drive your elbows back past your torso, squeezing your shoulder blades together at the end. Slowly return the arms forward with control over 3 seconds.",
-        tip: "OPEN PALM GRIP is essential — loop the band over your palm rather than gripping tightly. A tight grip combined with elbow flexion is the exact mechanism that aggravates tennis elbow. Take 3 full seconds to return your arms forward.",
-        search: "resistance band seated row"
-      },
-      {
-        name: "Face Pull",
-        sets: 3,
+        name: "Lateral Raises",
+        sets: 2,
         reps: 15,
-        anchor: "Hold band at face height, pull toward forehead",
-        muscles: "Rear Delts · Rotator Cuff · Upper Back",
-        desc: "Hold the band at face height with both hands, palms facing down. Pull the band toward your forehead while flaring your elbows high and wide — hands should end up beside your ears at the finish position. This builds the rear deltoids and external rotators, which are chronically weak and underworked in most people.",
-        tip: "Elbows must travel high — if they drop, you lose the rear delt and rotator cuff stimulus. Wrists stay completely neutral throughout; any deviation risks elbow aggravation. Use a lighter band than feels necessary.",
-        search: "resistance band face pull"
+        anchor: "Step on band, raise arms to sides",
+        muscles: "Side Deltoids",
+        desc: "Stand on the band with one or both feet. Hold handles at your sides with a slight bend in the elbows. Raise both arms out to the sides simultaneously until they reach shoulder height, then lower with control. This isolates the medial deltoid — the muscle responsible for shoulder width and roundness.",
+        tip: "Lead the movement with your elbows, not your hands — imagine pouring water out of a jug as you raise. Stop at shoulder height; going higher shifts the work to the traps. Keep your torso completely still.",
+        search: "resistance band lateral raise"
       }
     ],
     core: [
@@ -202,7 +202,7 @@ const DAYS = [
   {
     id: "thursday",
     label: "THU",
-    title: "Upper B + Core",
+    title: "Pull + Core",
     type: "training",
     color: "#fb7185",
     icon: "🔴",
@@ -228,53 +228,43 @@ const DAYS = [
     ],
     exercises: [
       {
-        name: "Bent Over Row",
+        name: "Seated Row",
         sets: 3,
-        reps: 12,
-        anchor: "Both feet on band, hinge to 45 degrees",
-        muscles: "Lats · Rhomboids · Rear Delts",
-        desc: "Stand on the band, feet hip-width. Hinge forward at the hips to about 45 degrees, keeping your back flat and core braced. Row both handles toward your hips simultaneously, driving elbows back and squeezing the shoulder blades together at the top. Lower with control.",
-        tip: "Open palm grip only — critical for elbow safety. Back must stay flat — if it rounds, reduce resistance or reduce the hinge angle. Think chest pointing toward the floor throughout the set. Two seconds up, three seconds down.",
-        search: "resistance band bent over row"
+        reps: "8-12",
+        anchor: "Sit on floor, band around both feet",
+        muscles: "Lats · Rhomboids · Biceps · Rear Delts",
+        desc: "Sit on the floor with legs extended, band looped around both feet. Start with arms extended and a slight forward lean, then drive your elbows back past your torso, squeezing your shoulder blades together at the end. Slowly return the arms forward with control over 3 seconds.",
+        tip: "Sit tall with your chest up and ribs down. The upright position keeps your lower back and pelvis out of the movement, which suits anterior pelvic tilt better than a bent-over row. OPEN PALM GRIP is essential — loop the band over your palm rather than gripping tightly. A tight grip combined with elbow flexion is the exact mechanism that aggravates tennis elbow. Take 3 full seconds to return your arms forward.",
+        search: "resistance band seated row"
       },
       {
-        name: "Push-Up",
+        name: "Band Lat Pulldown",
         sets: 3,
-        reps: "8-15",
-        anchor: "Floor, or hands elevated on a sturdy surface",
-        muscles: "Chest · Triceps · Front Delts · Core",
-        desc: "Hands slightly wider than shoulders, body in one straight line from head to heels. Lower your chest to about a fist's height from the floor, then press back up. If you cannot do 8 clean reps, raise your hands on a bench or sturdy counter.",
-        tip: "Use fists or push-up handles to keep your wrists neutral and spare the forearm extensors. Elbows about 45 degrees from your torso. Squeeze your glutes so your lower back does not sag into anterior tilt. Stop 2 reps short of failure.",
-        search: "push up form"
+        reps: "8-10",
+        anchor: "Standing, band held taut overhead, pull apart and down",
+        muscles: "Lats · Teres Major · Biceps",
+        desc: "Hold the band above your head with your hands wider than shoulder width and the band already taut. Pull your hands apart and down toward your upper chest, driving your elbows down and back. Squeeze your lats for a second, then return slowly over 3 seconds.",
+        tip: "No anchor needed: the resistance comes from stretching the band apart. Keep your ribs down and do not lean back, so your lower back stays out of it. Keep a relaxed grip and let your elbows do the work. A heavier band or a slow return makes 8-10 reps hard.",
+        search: "band lat pulldown without anchor"
       },
       {
-        name: "Lateral Raises",
-        sets: 3,
+        name: "Face Pull",
+        sets: 2,
         reps: 15,
-        anchor: "Step on band, raise arms to sides",
-        muscles: "Side Deltoids",
-        desc: "Stand on the band with one or both feet. Hold handles at your sides with a slight bend in the elbows. Raise both arms out to the sides simultaneously until they reach shoulder height, then lower with control. This isolates the medial deltoid — the muscle responsible for shoulder width and roundness.",
-        tip: "Lead the movement with your elbows, not your hands — imagine pouring water out of a jug as you raise. Stop at shoulder height; going higher shifts the work to the traps. Keep your torso completely still.",
-        search: "resistance band lateral raise"
-      },
-      {
-        name: "Tricep Pushdown",
-        sets: 3,
-        reps: 12,
-        anchor: "Hold band overhead, push down",
-        muscles: "Triceps",
-        desc: "Loop the band above you or hold it overhead with one hand while the other works. Keep your upper arm pinned against your side, elbow at 90 degrees. Extend your forearm downward until your arm is fully straight, squeezing the tricep hard at the bottom, then slowly return.",
-        tip: "The golden rule: upper arms do not move. If your elbow drifts forward or backward during the rep, you are using momentum rather than the tricep. Wrist stays completely neutral — critical for tennis elbow management.",
-        search: "resistance band tricep pushdown"
+        anchor: "Hold band at face height, pull toward forehead",
+        muscles: "Rear Delts · Rotator Cuff · Upper Back",
+        desc: "Hold the band at face height with both hands, palms facing down. Pull the band toward your forehead while flaring your elbows high and wide — hands should end up beside your ears at the finish position. This builds the rear deltoids and external rotators, which are chronically weak and underworked in most people.",
+        tip: "Elbows must travel high — if they drop, you lose the rear delt and rotator cuff stimulus. Wrists stay completely neutral throughout; any deviation risks elbow aggravation. Use a lighter band than feels necessary.",
+        search: "resistance band face pull"
       },
       {
         name: "Hammer Curl",
-        sets: 3,
+        sets: 2,
         reps: 12,
         anchor: "Both feet on band, thumbs pointing up",
         muscles: "Biceps · Brachialis · Brachioradialis",
         desc: "Stand on the band with feet hip-width. Hold handles with a neutral grip — thumbs pointing up, palms facing each other. Curl both hands toward your shoulders keeping elbows pinned at your sides, then lower with control. The neutral grip shifts emphasis to the brachialis and dramatically reduces rotational stress on the elbow.",
-        tip: "Neutral wrist throughout the entire movement — this is what makes it safe for tennis elbow. Do not swing the elbows forward at the top; keep them stationary at your sides. A slow 3-second descent is where much of the muscle-building stimulus comes from.",
+        tip: "Keep it light and do not push through elbow pain. Neutral wrist throughout the entire movement — this is what makes it safe for tennis elbow. Do not swing the elbows forward at the top; keep them stationary at your sides. A slow 3-second descent is where much of the muscle-building stimulus comes from.",
         search: "resistance band hammer curl"
       }
     ],
@@ -480,6 +470,7 @@ const DAYS = [
     ]
   }
 ];
+
 
 const PROGRESS_KEY = "workout_tracker_progress_v3";
 function loadProgress() { try { const r = localStorage.getItem(PROGRESS_KEY); return r ? JSON.parse(r) : {}; } catch { return {}; } }
@@ -857,6 +848,17 @@ function ExCard({ ex, expanded, onToggle, color, index, dayId, getLog, updateLog
 
 
 const BODY_KEY = "recomp_body_log_v1";
+const LIMITS = { weight: [80, 400], waist: [15, 80], bf: [3, 60], cal: [0, 6000], protein: [0, 400] };
+const ok = (k, v) => v != null && v >= LIMITS[k][0] && v <= LIMITS[k][1];
+const DAY_TARGETS = {
+  1: { name: "Monday", kcal: 1600, carbs: 150, note: "Recovery day after the game. Do not under-eat: keep protein up while your muscles refill." },
+  2: { name: "Tuesday", kcal: 1550, carbs: 135, note: "Upper A. Normal day, keep protein steady." },
+  3: { name: "Wednesday", kcal: 1750, carbs: 185, note: "Lower A, your hardest session. Put the extra carbs before and after training." },
+  4: { name: "Thursday", kcal: 1550, carbs: 135, note: "Upper B. Normal day, keep protein steady." },
+  5: { name: "Friday", kcal: 1500, carbs: 120, note: "Light lower session. Keep it easy and eat a little lighter." },
+  6: { name: "Saturday", kcal: 1600, carbs: 150, note: "Light shoulders and arms. Make your carbs count (rice, pasta, potatoes, fruit) to fuel tomorrow's game." },
+  0: { name: "Sunday", kcal: 1900, carbs: 220, note: "Night game. Carbs at lunch, a light carb and protein meal 2-3 hours before kickoff, then protein and carbs after." },
+};
 const START = { weight: 143, bf: 17.7 };
 const TARGET_BF = 12;
 function loadBody() { try { const r = localStorage.getItem(BODY_KEY); return r ? JSON.parse(r) : {}; } catch { return {}; } }
@@ -869,11 +871,15 @@ const fmt = (v, dp = 1) => v == null ? "–" : v.toFixed(dp);
 function StatsView({ completedDays, trainingDays }) {
   const [log, setLog] = useState(loadBody);
   const [form, setForm] = useState({ date: isoDay(), weight: "", waist: "", bf: "", cal: "", protein: "" });
+  const [err, setErr] = useState("");
   const FIELDS = [["weight", "Weight (lbs)"], ["waist", "Waist (in)"], ["bf", "Body fat %"], ["cal", "Calories"], ["protein", "Protein (g)"]];
 
   const save = () => {
     const entry = {};
-    FIELDS.forEach(([k]) => { const v = parseFloat(form[k]); if (!isNaN(v)) entry[k] = v; });
+    const bad = [];
+    FIELDS.forEach(([k, name]) => { const v = parseFloat(form[k]); if (isNaN(v)) return; if (ok(k, v)) entry[k] = v; else bad.push(name); });
+    if (bad.length) { setErr(`Check the value for: ${bad.join(", ")}`); return; }
+    setErr("");
     if (!Object.keys(entry).length) return;
     const next = { ...log, [form.date]: { ...log[form.date], ...entry } };
     setLog(next); saveBody(next);
@@ -881,9 +887,9 @@ function StatsView({ completedDays, trainingDays }) {
   };
 
   const sorted = Object.entries(log).sort(([a], [b]) => (a < b ? -1 : 1));
-  const vals = (key, fromAgo, toAgo) => sorted.filter(([d, e]) => d > daysAgo(fromAgo) && d <= daysAgo(toAgo) && e[key] != null).map(([, e]) => e[key]);
-  const latest = key => { const r = [...sorted].reverse().find(([, e]) => e[key] != null); return r ? r[1][key] : null; };
-  const first = key => { const r = sorted.find(([, e]) => e[key] != null); return r ? r[1][key] : null; };
+  const vals = (key, fromAgo, toAgo) => sorted.filter(([d, e]) => d > daysAgo(fromAgo) && d <= daysAgo(toAgo) && ok(key, e[key])).map(([, e]) => e[key]);
+  const latest = key => { const r = [...sorted].reverse().find(([, e]) => ok(key, e[key])); return r ? r[1][key] : null; };
+  const first = key => { const r = sorted.find(([, e]) => ok(key, e[key])); return r ? r[1][key] : null; };
 
   const wNow = avg(vals("weight", 7, 0)), wPrev = avg(vals("weight", 14, 7));
   const change = wNow != null && wPrev != null ? wNow - wPrev : null;
@@ -900,7 +906,7 @@ function StatsView({ completedDays, trainingDays }) {
     else verdict = { text: "Flat or slow. Check your logging (oils, drinks, weekends) before cutting calories further.", color: "#fbbf24" };
   }
 
-  const pts = sorted.filter(([, e]) => e.weight != null).slice(-28).map(([, e]) => e.weight);
+  const pts = sorted.filter(([, e]) => ok("weight", e.weight)).slice(-28).map(([, e]) => e.weight);
   let spark = null;
   if (pts.length >= 2) {
     const lo = Math.min(...pts), hi = Math.max(...pts), span = hi - lo || 1;
@@ -911,11 +917,14 @@ function StatsView({ completedDays, trainingDays }) {
   const lbl = { fontSize: 10, color: "#475569", letterSpacing: "0.8px", textTransform: "uppercase", marginBottom: 6, fontWeight: 700 };
   const big = c => ({ fontSize: 20, fontWeight: 700, color: c, fontFamily: "'Space Grotesk'" });
   const sub = { fontSize: 11, color: "#475569", marginTop: 2 };
+  const tDay = DAY_TARGETS[new Date(`${form.date}T12:00:00`).getDay()] || DAY_TARGETS[1];
+  const tLog = log[form.date] || {};
+  const remaining = tLog.cal != null ? tDay.kcal - tLog.cal : null;
   const cells = [
     { l: "Body fat", v: `${fmt(bf0)}%`, s: `goal ${TARGET_BF}%`, c: "#fb923c" },
     { l: "Goal weight", v: `${fmt(goalWeight)} lbs`, s: "if lean mass is kept", c: "#34d399" },
     { l: "Waist", v: waistNow != null ? `${fmt(waistNow)} in` : "–", s: waistNow != null && waistFirst != null ? `${waistNow - waistFirst > 0 ? "+" : ""}${fmt(waistNow - waistFirst)} since start` : "log to track", c: "#38bdf8" },
-    { l: "Avg calories (7d)", v: calAvg != null ? Math.round(calAvg).toLocaleString() : "–", s: "target 1,550–1,650", c: "#fbbf24" },
+    { l: "Avg calories (7d)", v: calAvg != null ? Math.round(calAvg).toLocaleString() : "–", s: "weekly target ~1,640/day", c: "#fbbf24" },
     { l: "Avg protein (7d)", v: proAvg != null ? `${Math.round(proAvg)} g` : "–", s: "target 130–145 g", c: "#fb7185" },
     { l: "Fat to lose", v: `${fmt(Math.max(0, w0 - goalWeight))} lbs`, s: "to reach 12%", c: "#c084fc" },
   ];
@@ -925,6 +934,17 @@ function StatsView({ completedDays, trainingDays }) {
     <div style={{ padding: "16px 14px 32px" }}>
       <div style={{ fontFamily: "'Space Grotesk'", fontWeight: 700, fontSize: 20, color: "#fff", marginBottom: 4 }}>Cut Progress</div>
       <div style={{ fontSize: 12, color: "#475569", marginBottom: 18 }}>Goal 12% body fat · judge the 7-day average, not a single weigh-in</div>
+
+      {/* Daily target */}
+      <div style={{ ...card, marginBottom: 12, padding: "14px 16px", border: "1px solid rgba(251,191,36,0.25)" }}>
+        <div style={{ ...lbl, color: "#fbbf24" }}>{tDay.name} target · {form.date}</div>
+        <div style={{ display: "flex", alignItems: "baseline", gap: 8 }}>
+          <span style={big("#fff")}>{tDay.kcal.toLocaleString()} kcal</span>
+          {remaining != null && <span style={{ fontSize: 12, fontWeight: 600, color: remaining >= 0 ? "#34d399" : "#fb923c" }}>{remaining >= 0 ? `${remaining} left` : `${-remaining} over`}</span>}
+        </div>
+        <div style={sub}>Protein 130–145 g · Carbs ~{tDay.carbs} g · Fat 45–55 g</div>
+        <div style={{ fontSize: 12, color: "#94a3b8", marginTop: 8, lineHeight: 1.5 }}>{tDay.note}</div>
+      </div>
 
       {/* Weekly pace */}
       <div style={{ background: "rgba(52,211,153,0.07)", border: "1px solid rgba(52,211,153,0.2)", borderRadius: 20, padding: "18px 20px", marginBottom: 12 }}>
@@ -964,6 +984,7 @@ function StatsView({ completedDays, trainingDays }) {
           ))}
         </div>
         <button onClick={save} className="ripple" style={{ width: "100%", marginTop: 10, padding: "11px", borderRadius: 12, border: "none", background: "#34d399", color: "#000", fontWeight: 700, fontSize: 13, cursor: "pointer" }}>Save entry</button>
+        {err && <div style={{ fontSize: 12, color: "#fb923c", marginTop: 8 }}>{err}</div>}
         <div style={{ fontSize: 11, color: "#475569", marginTop: 8, lineHeight: 1.5 }}>Weigh in each morning under the same conditions. Fill only what you have; saving the same date again updates that day.</div>
       </div>
 
