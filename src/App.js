@@ -66,24 +66,24 @@ const DAYS = [
     ],
     exercises: [
       {
-        name: "Incline Band Press",
+        name: "Door-Anchor Chest Press",
         sets: 3,
-        reps: "8-10",
-        anchor: "Standing, step on band, press up and forward at about 30°",
-        muscles: "Upper Chest · Front Delt · Triceps",
-        desc: "Stand with both feet on the band and a handle in each hand at chest height, palms facing each other if the handles allow. Press forward and up at roughly 30°, the angle of a 30° incline bench, until your arms are nearly straight. Return over 3 seconds. Use the heaviest band you can control for 8-10 reps.",
-        tip: "A neutral (palms-facing) hand position is easier on the elbow. Keep wrists stacked over elbows and elbows about 45° from your torso. Ribs down and glutes squeezed so your lower back does not arch into anterior tilt. If 8-10 reps feel easy, double the band or pause 1 second at the top.",
-        search: "incline band chest press"
+        reps: "10-12",
+        anchor: "Door anchor at chest height, stand facing away, press forward",
+        muscles: "Chest · Front Delt · Triceps",
+        desc: "Hook the anchor at chest height and stand with your back to the door, one step forward so the band is taut. Hold the handles at chest level with palms facing each other if possible, press forward until arms are nearly straight, then return over 3 seconds.",
+        tip: "Wrap the handle around your palm to take load off your fingers. Keep ribs down and glutes squeezed so your lower back does not arch. Step farther forward for more resistance.",
+        search: "door anchor chest press band"
       },
       {
-        name: "Low-to-High Band Fly",
+        name: "Door-Anchor Low-to-High Fly",
         sets: 2,
         reps: "12-15",
-        anchor: "Standing, both feet on band, sweep handles up and together",
+        anchor: "Door anchor set low, stand side-on, sweep handle up and across",
         muscles: "Upper Chest · Front Delt",
-        desc: "Stand on the band with a handle in each hand beside your hips, a slight bend in the elbows and a slight forward lean. Sweep your hands up and together to about chin height, squeeze for a second, then lower slowly. Alternate sets with the incline press.",
-        tip: "Keep the elbow angle fixed so it stays a chest movement. Hold the handles loosely to spare your forearm extensors. If the band is too light, step wider or shorten the band under your feet.",
-        search: "low to high band chest fly"
+        desc: "Anchor the band low on the door. Stand side-on with the handle in your outside hand, elbow soft. Sweep the handle up and across to about chin height, squeeze, then return slowly. Repeat on the other side.",
+        tip: "Keep the elbow angle fixed so this stays a chest movement. Wrap the handle around your wrist if the grip tires.",
+        search: "door anchor low to high chest fly"
       },
       {
         name: "Overhead Press",
@@ -112,6 +112,16 @@ const DAYS = [
         sets: 3,
         reps: "20s",
         note: "Lie on your back, knees bent, feet flat. Flatten your lower back completely into the floor by simultaneously contracting your abs and squeezing your glutes — there should be zero gap between your spine and the floor. Hold and breathe. This is the exact opposite movement to anterior pelvic tilt."
+      },
+      {
+        name: "Pallof Press",
+        sets: 3,
+        reps: "10 each side",
+        anchor: "Door anchor at chest height, stand side-on to it",
+        muscles: "Obliques · Deep Core",
+        desc: "Stand side-on to the anchor with the band at your chest. Hold the handle at your sternum, feet hip-width. Press straight out in front of you, hold 2 seconds while resisting the band from pulling you sideways, then bring it back in.",
+        tip: "This is an anti-rotation core exercise: the goal is to stay still, not to move. Brace your abs and keep ribs down. Wrap the handle around the wrist if your grip tires.",
+        search: "pallof press anti rotation band"
       },
       {
         name: "Plank Hold",
@@ -166,24 +176,24 @@ const DAYS = [
         search: "resistance band squat"
       },
       {
-        name: "Romanian Deadlift",
+        name: "Double-Leg Band Glute Bridge",
         sets: 3,
-        reps: 12,
-        anchor: "Both feet on band, hinge at hips",
-        muscles: "Hamstrings · Glutes · Lower Back",
-        desc: "Stand on the band, feet hip-width. Hold handles at hip height. Maintain a soft bend in the knees throughout — this is a hinge, not a squat. Push your hips back as far as possible while keeping your back completely flat, letting the handles travel down your thighs toward the floor. You should feel a deep stretch in your hamstrings.",
-        tip: "Hips go back, not down — imagine pushing a door shut behind you with your hips. Keep the band handles close to your body throughout. If your lower back rounds at the bottom, you have gone too far — reduce the range until hamstring flexibility improves.",
-        search: "resistance band romanian deadlift"
+        reps: "10-12",
+        anchor: "Lying on the floor, band looped above the knees, pillow or block under hips optional",
+        muscles: "Glutes · Hamstrings · Lower Back Support",
+        desc: "Lie on your back with knees bent and feet flat, feet about hip-width apart. Loop the band just above your knees and press your knees gently out against it. Drive your hips up until your body forms a straight line from knees to shoulders, squeeze your glutes for a second, then lower slowly over 3 seconds.",
+        tip: "No handles, so your fingers stay out of it. Keep your ribs down and do not arch your lower back at the top, which is the anterior tilt pattern to avoid. Push through your heels. A pillow under the hips helps if the floor is hard.",
+        search: "band glute bridge knees"
       },
       {
-        name: "Glute Bridge with Band",
+        name: "Lying Band Hamstring Curl",
         sets: 3,
-        reps: 15,
-        anchor: "Band across hips, ends held to floor",
-        muscles: "Glutes · Hamstrings · Core · Hip Stabilisers",
-        desc: "Lie on your back, knees bent, feet flat hip-width apart. Lay the band across your hip bones and hold each end to the floor beside you. Drive through your heels to lift your hips, squeezing your glutes hard at the top. Hold for a full second, then lower slowly.",
-        tip: "The squeeze at the top is everything — hold it for a full second every single rep. Your body should form a straight line from knees to shoulders at the peak. If you feel your hamstrings cramping rather than your glutes working, move your feet slightly further from your body.",
-        search: "resistance band glute bridge"
+        reps: "10-12 each",
+        anchor: "Lying face down, band looped on one ankle, other end anchored under the opposite foot",
+        muscles: "Hamstrings · Calves",
+        desc: "Lie face down with your legs straight. Loop the band around one ankle and anchor the other end under your opposite foot. Curl your heel toward your glute, pause briefly, then lower slowly over 3 seconds. Do one side, then the other.",
+        tip: "Keep your hips flat on the floor and your pelvis from rocking. Use a band strong enough that the last 2 reps are hard but controlled. No handles, so no grip.",
+        search: "lying band hamstring curl"
       }
     ],
     apt: [
@@ -196,6 +206,28 @@ const DAYS = [
         name: "Couch Stretch",
         reps: "45s each side",
         note: "Facing away from a wall, place the top of one foot elevated on the surface behind you. Front leg in a lunge, torso upright. You will feel a deep pull through the quad and hip flexor. This is the deepest hip flexor stretch available without equipment and is particularly effective after squats when the quad is already warm."
+      }
+    ],
+    core: [
+      {
+        name: "Hollow Body Hold",
+        sets: 3,
+        reps: "20-30s",
+        anchor: "Floor, lower back pressed gently into the floor",
+        muscles: "Deep Abs · Hip Flexors",
+        desc: "Lie on your back, arms overhead, legs straight and lifted a few inches. Press your lower back into the floor and hold. Bend knees if you cannot keep your back flat.",
+        tip: "Lower back must stay on the floor. This is the anti-extension hold that resists anterior pelvic tilt. Stop if your back arches.",
+        search: "hollow body hold"
+      },
+      {
+        name: "Bird Dog",
+        sets: 2,
+        reps: "8 each side",
+        anchor: "Hands and knees",
+        muscles: "Lower Back · Glutes · Deep Core",
+        desc: "From hands and knees, extend one arm forward and the opposite leg back, keeping hips level. Hold 2 seconds, return, and switch.",
+        tip: "Move slowly and keep the pelvis still. Do not let the lower back sag or arch.",
+        search: "bird dog exercise"
       }
     ]
   },
@@ -228,14 +260,14 @@ const DAYS = [
     ],
     exercises: [
       {
-        name: "Seated Row",
+        name: "Door-Anchor Seated Row (wide grip)",
         sets: 3,
-        reps: "8-12",
-        anchor: "Sit on floor, band around both feet",
-        muscles: "Lats · Rhomboids · Biceps · Rear Delts",
-        desc: "Sit on the floor with legs extended, band looped around both feet. Start with arms extended and a slight forward lean, then drive your elbows back past your torso, squeezing your shoulder blades together at the end. Slowly return the arms forward with control over 3 seconds.",
-        tip: "Sit tall with your chest up and ribs down. The upright position keeps your lower back and pelvis out of the movement, which suits anterior pelvic tilt better than a bent-over row. OPEN PALM GRIP is essential — loop the band over your palm rather than gripping tightly. A tight grip combined with elbow flexion is the exact mechanism that aggravates tennis elbow. Take 3 full seconds to return your arms forward.",
-        search: "resistance band seated row"
+        reps: "10-12",
+        anchor: "Door anchor at chest height, sit or kneel facing it",
+        muscles: "Lats · Rhomboids · Rear Delt · Biceps",
+        desc: "Anchor the band at chest height. Sit tall facing it with a wide grip or a loop around your wrists. Pull your elbows back toward your ribs, squeeze your shoulder blades, then return with a 3-second stretch.",
+        tip: "Sitting tall keeps your lower back and pelvis out of it, which suits anterior pelvic tilt. Drive with the elbows, not the hands.",
+        search: "door anchor seated row"
       },
       {
         name: "Band Lat Pulldown",
@@ -276,10 +308,24 @@ const DAYS = [
         note: "Lie on your back with arms pointing at the ceiling and knees bent at 90 degrees in the air. Slowly lower your right arm overhead while simultaneously extending your left leg toward the floor — both hovering just above the surface. Return and repeat on the opposite side. Your lower back must remain completely flat against the floor the entire time."
       },
       {
-        name: "Bicycle Crunch",
+        name: "Hollow Body Hold",
         sets: 3,
-        reps: 20,
-        note: "Lie on your back, hands lightly behind your head — do not pull on your neck. Bring one knee toward your chest while rotating your opposite elbow toward it, extending the other leg straight and low. Alternate sides in a slow, deliberate pedalling motion. The rotation trains the obliques which are essential for spinal stability."
+        reps: "20-30s",
+        anchor: "Floor, lower back pressed gently into the floor",
+        muscles: "Deep Abs · Hip Flexors",
+        desc: "Lie on your back, arms overhead, legs straight and lifted a few inches. Press your lower back into the floor and hold. Bend knees if you cannot keep your back flat.",
+        tip: "Lower back must stay on the floor. This is the anti-extension hold that resists anterior pelvic tilt. Stop if your back arches.",
+        search: "hollow body hold"
+      },
+      {
+        name: "Side Plank (knees bent option)",
+        sets: 2,
+        reps: "20-30s each side",
+        anchor: "Floor, forearm under shoulder",
+        muscles: "Obliques · Quadratus Lumborum",
+        desc: "Lie on your side with your forearm under your shoulder and knees bent or straight. Lift your hips until your body forms a line from head to knees or heels. Hold, breathing steadily.",
+        tip: "Keep hips from sagging and your shoulder stacked over the elbow. Start with knees bent.",
+        search: "side plank"
       }
     ]
   },
@@ -364,6 +410,24 @@ const DAYS = [
         reps: "45s each side",
         note: "Facing away from a wall, place the top of one foot elevated on the surface behind you. Front leg in a lunge, torso upright. You will feel a deep pull through the quad and hip flexor. This is the deepest hip flexor stretch available without equipment and is particularly effective after squats when the quad is already warm."
       }
+    ],
+    core: [
+      {
+        name: "Dead Bug",
+        sets: 3,
+        reps: "10 each side",
+        note: "Lie on your back with arms pointing at the ceiling and knees bent at 90 degrees in the air. Slowly lower your right arm overhead while simultaneously extending your left leg toward the floor — both hovering just above the surface. Return and repeat on the opposite side. Your lower back must remain completely flat against the floor the entire time."
+      },
+      {
+        name: "Side Plank (knees bent option)",
+        sets: 2,
+        reps: "20-30s each side",
+        anchor: "Floor, forearm under shoulder",
+        muscles: "Obliques · Quadratus Lumborum",
+        desc: "Lie on your side with your forearm under your shoulder and knees bent or straight. Lift your hips until your body forms a line from head to knees or heels. Hold, breathing steadily.",
+        tip: "Keep hips from sagging and your shoulder stacked over the elbow. Start with knees bent.",
+        search: "side plank"
+      }
     ]
   },
   {
@@ -400,14 +464,14 @@ const DAYS = [
         search: "resistance band lateral raise"
       },
       {
-        name: "Tricep Pushdown",
+        name: "Door-Anchor Tricep Pushdown",
         sets: 2,
         reps: 12,
-        anchor: "Hold band overhead, push down",
+        anchor: "Door anchor high, face it, elbows at sides",
         muscles: "Triceps",
-        desc: "Loop the band above you or hold it overhead with one hand while the other works. Keep your upper arm pinned against your side, elbow at 90 degrees. Extend your forearm downward until your arm is fully straight, squeezing the tricep hard at the bottom, then slowly return.",
-        tip: "The golden rule: upper arms do not move. If your elbow drifts forward or backward during the rep, you are using momentum rather than the tricep. Wrist stays completely neutral — critical for tennis elbow management.",
-        search: "resistance band tricep pushdown"
+        desc: "Anchor the band above head height. Face it with elbows tucked at your sides. Push the handle down until your arms are straight, then return slowly.",
+        tip: "Wrap the handle around your wrist to spare your fingers.",
+        search: "door anchor tricep pushdown"
       },
       {
         name: "Face Pull",
@@ -441,6 +505,18 @@ const DAYS = [
         reps: "60s",
         note: "Kneel and sit back toward your heels, arms stretched forward on the floor. Let your lower back completely decompress — it should feel like space opening between your vertebrae. Breathe deeply into your lower back on each inhale. This counteracts the compression your spine accumulates throughout the day and from training."
       }
+    ],
+    core: [
+      {
+        name: "Side Plank (knees bent option)",
+        sets: 2,
+        reps: "20-30s each side",
+        anchor: "Floor, forearm under shoulder",
+        muscles: "Obliques · Quadratus Lumborum",
+        desc: "Lie on your side with your forearm under your shoulder and knees bent or straight. Lift your hips until your body forms a line from head to knees or heels. Hold, breathing steadily.",
+        tip: "Keep hips from sagging and your shoulder stacked over the elbow. Start with knees bent.",
+        search: "side plank"
+      }
     ]
   },
   {
@@ -470,6 +546,9 @@ const DAYS = [
     ]
   }
 ];
+
+
+
 
 
 const PROGRESS_KEY = "workout_tracker_progress_v3";
